@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260">
+<defs>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="7" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FF3D8A"/><stop offset="1" stop-color="#35E6FF"/>
+</linearGradient>
+</defs>
+<rect width="640" height="260" fill="#14082B"/>
+<path d="M320 118 Q290 96 290 76 Q290 61 304 61 Q314 61 320 72 Q326 61 336 61 Q350 61 350 76 Q350 96 320 118 Z" fill="#FF3D8A" filter="url(#glow)"/>
+<text x="320" y="180" font-family="Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="10" text-anchor="middle" fill="url(#lg)" filter="url(#glow)">NEON HEARTS</text>
+<text x="320" y="218" font-family="Arial, sans-serif" font-size="20" letter-spacing="14" text-anchor="middle" fill="#FFC94D" opacity="0.9">ネオン ハーツ</text>
+</svg>

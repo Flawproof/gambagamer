@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2B1A55"/><stop offset="1" stop-color="#1E0F3D"/>
+</linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="url(#bg)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#FF3D8A" stroke-opacity="0.35" stroke-width="10" filter="url(#glow)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#FFC94D" stroke-width="3"/>
+
+<path d="M120 178 Q60 132 60 92 Q60 62 88 62 Q108 62 120 84 Q132 62 152 62 Q180 62 180 92 Q180 132 120 178 Z" fill="#FF3D8A" stroke="#FF7EB4" stroke-width="4" filter="url(#glow)"/>
+<path d="M120 168 Q70 128 70 94 Q70 70 90 70 Q106 70 120 92 Q134 70 150 70 Q170 70 170 94 Q170 128 120 168 Z" fill="none" stroke="white" stroke-opacity="0.5" stroke-width="3"/>
+<path d="M92 84 Q84 92 84 104" stroke="white" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85"/>
+<text x="120" y="212" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="8" text-anchor="middle" fill="#FFC94D" filter="url(#softglow)">WILD</text>
+
+</svg>

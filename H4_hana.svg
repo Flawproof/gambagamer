@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2B1A55"/><stop offset="1" stop-color="#1E0F3D"/>
+</linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="url(#bg)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#35E6FF" stroke-opacity="0.35" stroke-width="10" filter="url(#glow)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#35E6FF" stroke-width="3"/>
+
+<circle cx="120" cy="118" r="74" fill="#14082B" stroke="#35E6FF" stroke-opacity="0.25" stroke-width="14" filter="url(#glow)"/>
+<circle cx="120" cy="118" r="74" fill="none" stroke="#35E6FF" stroke-width="3"/>
+<text x="120" y="150" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" text-anchor="middle" fill="#35E6FF" filter="url(#glow)">K</text>
+<text x="196" y="222" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#35E6FF" opacity="0.85">王</text>
+<path d="M40 40 l14 0 m-7 -7 l0 14" stroke="#35E6FF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+</svg>

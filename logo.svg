@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2B1A55"/><stop offset="1" stop-color="#1E0F3D"/>
+</linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="url(#bg)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#C77DFF" stroke-opacity="0.35" stroke-width="10" filter="url(#glow)"/>
+<rect x="6" y="6" width="228" height="228" rx="28" fill="none" stroke="#C77DFF" stroke-width="3"/>
+
+<clipPath id="pc"><rect x="14" y="14" width="212" height="212" rx="22"/></clipPath>
+<g clip-path="url(#pc)">
+<rect x="14" y="14" width="212" height="212" fill="#14082B"/>
+<circle cx="50" cy="50" r="3" fill="#35E6FF" opacity="0.7"/>
+<circle cx="200" cy="70" r="2.5" fill="#FF3D8A" opacity="0.7"/>
+<circle cx="185" cy="35" r="2" fill="#FFC94D" opacity="0.7"/>
+<circle cx="35" cy="180" r="2" fill="#FFB7D5" opacity="0.6"/>
+
+<path d="M64 96 Q48 140 56 206 L184 206 Q192 140 176 96 Z" fill="#332950"/>
+
+<path d="M74 210 Q78 168 96 156 L144 156 Q162 168 166 210 Z" fill="#C42B3D"/>
+<path d="M108 150 L132 150 L132 172 Q120 182 108 172 Z" fill="#FFE3D0"/>
+<path d="M108 150 L132 150 L132 160 Q120 168 108 160 Z" fill="#F2C3A8"/>
+<ellipse cx="120" cy="112" rx="46" ry="50" fill="#FFE3D0"/>
+<path d="M74 112 Q74 152 96 158 Q120 168 144 158 Q166 152 166 112 Q166 150 120 154 Q74 150 74 112" fill="#F2C3A8" opacity="0.5"/>
+<ellipse cx="97" cy="118" rx="12" ry="16" fill="white"/>
+<ellipse cx="97" cy="119" rx="9" ry="13" fill="#B08CFF"/>
+<ellipse cx="97" cy="121" rx="5.5" ry="8" fill="#241436"/>
+<circle cx="94" cy="114" r="3.4" fill="white"/>
+<circle cx="100" cy="123" r="1.6" fill="white" opacity="0.9"/>
+<ellipse cx="143" cy="118" rx="12" ry="16" fill="white"/>
+<ellipse cx="143" cy="119" rx="9" ry="13" fill="#B08CFF"/>
+<ellipse cx="143" cy="121" rx="5.5" ry="8" fill="#241436"/>
+<circle cx="140" cy="114" r="3.4" fill="white"/>
+<circle cx="146" cy="123" r="1.6" fill="white" opacity="0.9"/>
+<path d="M84 102 Q97 96 110 102" stroke="#2A2140" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M130 102 Q143 96 156 102" stroke="#2A2140" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="84" cy="136" rx="8" ry="4.5" fill="#FF3D8A" opacity="0.35"/>
+<ellipse cx="156" cy="136" rx="8" ry="4.5" fill="#FF3D8A" opacity="0.35"/>
+<path d="M112 142 Q120 148 128 142" stroke="#C4485E" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<path d="M118 130 Q120 133 122 130" stroke="#F2C3A8" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+<path d="M72 120 Q62 70 100 56 Q122 48 144 58 Q178 74 168 120 Q164 92 148 86 Q150 102 143 108 Q138 84 118 82 Q98 84 94 108 Q86 102 89 86 Q76 92 72 120 Z" fill="#3E3260"/>
+<path d="M100 56 Q122 48 144 58 Q156 66 161 82 Q138 64 118 64 Q98 66 79 82 Q86 62 100 56 Z" fill="#4C3F73"/>
+<path d="M108 150 L132 150 L136 168 L120 178 L104 168 Z" fill="white"/>
+<path d="M104 168 L120 178 L136 168 L140 200 L100 200 Z" fill="#C42B3D"/>
+
+
+<g filter="url(#softglow)">
+<circle cx="168" cy="72" r="6" fill="#FFB7D5"/>
+<circle cx="176" cy="63" r="6" fill="#FFB7D5"/>
+<circle cx="181" cy="74" r="6" fill="#FFB7D5"/>
+<circle cx="172" cy="81" r="6" fill="#FFB7D5"/>
+<circle cx="162" cy="63" r="6" fill="#FFB7D5"/>
+<circle cx="171" cy="71" r="3" fill="#FFC94D"/>
+</g>
+
+</g>
+<rect x="14" y="192" width="212" height="34" fill="#14082B" opacity="0.78"/>
+<text x="120" y="216" font-family="Arial Black, Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="6" text-anchor="middle" fill="#C77DFF" filter="url(#softglow)">HANA</text>
+
+</svg>
